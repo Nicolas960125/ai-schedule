@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(which pnpm:*)",
+      "Bash(node -v 2>&1 && corepack enable 2>&1 && corepack prepare pnpm@latest --activate 2>&1)",
+      "Bash(grep:*)",
+      "Bash(pacman:*)",
+      "Bash(npm run:*)",
+      "Bash(git init && git add . && git commit -m \"$\\(cat <<'EOF'\nInitial commit: Plan de Implementación app\n\nVite + React + TypeScript + Tailwind CSS project ready for Vercel deployment.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\" 2>&1)",
+      "Bash(gh auth:*)",
+      "Bash(git branch -m main && git add . && git commit -m \"$\\(cat <<'EOF'\nInitial commit: Plan de Implementación app\n\nVite + React + TypeScript + Tailwind CSS project ready for Vercel deployment.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\" 2>&1)"
+    ]
+  }
+}
